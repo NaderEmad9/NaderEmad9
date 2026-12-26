@@ -2,7 +2,9 @@
 
 Software engineer in Riyadh with about three years of experience. I build apps for phones, the web and the desktop with Flutter, React and TypeScript, and the PostgreSQL databases behind them.
 
-Until November 2026 I was the only developer of a manufacturing company in Riyadh. I built its purchasing system alone, from the first table to release 2.15, in Arabic and English. It is a Flutter desktop app on PostgreSQL with 118 automated tests. That code is private.
+I am the only developer at a manufacturing company in Riyadh. I built its purchasing system alone, from the first table to release 2.15, in Arabic and English, and I use it every day. It is a Flutter desktop app on PostgreSQL with 118 automated tests. That code is private.
+
+I can also connect AI to a company's daily work and teach its team to use it, in Arabic and English.
 
 I'm looking for a full-time role in Riyadh or remote.
 
